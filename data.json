@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-11 23:36",
+  "updated": "2026-12-12 14:59",
   "today": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "matches": [
       {
         "id": 1,
@@ -174,7 +174,7 @@
         "hCn": "Borussia Mönchengladbach",
         "aCn": "Eintracht Frankfurt",
         "hr": 18,
-        "ar": 7,
+        "ar": 8,
         "odds": "待获取",
         "matchNum": "",
         "isLottery": false,
@@ -243,7 +243,7 @@
         "hCn": "Real Sociedad de Fútbol",
         "aCn": "Getafe CF",
         "hr": 7,
-        "ar": 17,
+        "ar": 18,
         "odds": "待获取",
         "matchNum": "",
         "isLottery": false,
@@ -334,7 +334,7 @@
         "a": "Bayer 04 Leverkusen",
         "hCn": "SV Werder Bremen",
         "aCn": "Bayer 04 Leverkusen",
-        "hr": 6,
+        "hr": 7,
         "ar": 3,
         "odds": "待获取",
         "matchNum": "",
@@ -396,29 +396,6 @@
       },
       {
         "id": 18,
-        "lg": "🇩🇪 德甲",
-        "matchDay": "2026-12-11",
-        "tm": "03:30",
-        "h": "Hamburger SV",
-        "a": "FC Schalke 04",
-        "hCn": "Hamburger SV",
-        "aCn": "FC Schalke 04",
-        "hr": 11,
-        "ar": 16,
-        "odds": "待获取",
-        "matchNum": "",
-        "isLottery": false,
-        "handicap": "",
-        "odds_hhad": "",
-        "h2h": "近期无交手记录",
-        "inj": "无关键伤停",
-        "fm": "主(LLLWW): 状态下滑，近5场2胜0平3负 | 客(LDWDL): 近5场1胜2平2负",
-        "xp": "football-data.org",
-        "hCrest": "https://crests.football-data.org/7.png",
-        "aCrest": "https://crests.football-data.org/6.png"
-      },
-      {
-        "id": 19,
         "lg": "🇮🇹 意甲",
         "matchDay": "2026-12-12",
         "tm": "03:45",
@@ -441,7 +418,7 @@
         "aCrest": "https://crests.football-data.org/103.png"
       },
       {
-        "id": 20,
+        "id": 19,
         "lg": "🇮🇹 意甲",
         "matchDay": "2026-12-13",
         "tm": "03:45",
@@ -464,7 +441,7 @@
         "aCrest": "https://crests.football-data.org/98.png"
       },
       {
-        "id": 21,
+        "id": 20,
         "lg": "🇮🇹 意甲",
         "matchDay": "2026-12-14",
         "tm": "03:45",
@@ -487,7 +464,7 @@
         "aCrest": "https://crests.football-data.org/5911.png"
       },
       {
-        "id": 22,
+        "id": 21,
         "lg": "🇫🇷 法甲",
         "matchDay": "2026-12-12",
         "tm": "03:45",
@@ -510,7 +487,7 @@
         "aCrest": "https://crests.football-data.org/546.png"
       },
       {
-        "id": 23,
+        "id": 22,
         "lg": "🇫🇷 法甲",
         "matchDay": "2026-12-12",
         "tm": "03:45",
@@ -533,7 +510,7 @@
         "aCrest": "https://crests.football-data.org/576.png"
       },
       {
-        "id": 24,
+        "id": 23,
         "lg": "🇫🇷 法甲",
         "matchDay": "2026-12-12",
         "tm": "03:45",
@@ -556,7 +533,7 @@
         "aCrest": "https://crests.football-data.org/531.png"
       },
       {
-        "id": 25,
+        "id": 24,
         "lg": "🇫🇷 法甲",
         "matchDay": "2026-12-12",
         "tm": "03:45",
@@ -579,7 +556,7 @@
         "aCrest": "https://crests.football-data.org/535.png"
       },
       {
-        "id": 26,
+        "id": 25,
         "lg": "🇫🇷 法甲",
         "matchDay": "2026-12-13",
         "tm": "03:45",
@@ -602,7 +579,7 @@
         "aCrest": "https://crests.football-data.org/516.png"
       },
       {
-        "id": 27,
+        "id": 26,
         "lg": "🏴 英超",
         "matchDay": "2026-12-14",
         "tm": "04:00",
@@ -625,30 +602,7 @@
         "aCrest": "https://crests.football-data.org/73.png"
       },
       {
-        "id": 28,
-        "lg": "🇪🇸 西甲",
-        "matchDay": "2026-12-11",
-        "tm": "04:00",
-        "h": "Elche CF",
-        "a": "Sevilla FC",
-        "hCn": "Elche CF",
-        "aCn": "Sevilla FC",
-        "hr": 19,
-        "ar": 5,
-        "odds": "待获取",
-        "matchNum": "",
-        "isLottery": false,
-        "handicap": "",
-        "odds_hhad": "",
-        "h2h": "近期无交手记录",
-        "inj": "无关键伤停",
-        "fm": "主(DLLLD): 状态下滑，近5场0胜2平3负 | 客(WWLDW): 状态良好，近5场3胜1平1负",
-        "xp": "football-data.org",
-        "hCrest": "https://crests.football-data.org/285.png",
-        "aCrest": "https://crests.football-data.org/559.png"
-      },
-      {
-        "id": 29,
+        "id": 27,
         "lg": "🇪🇸 西甲",
         "matchDay": "2026-12-12",
         "tm": "04:00",
@@ -671,7 +625,7 @@
         "aCrest": "https://crests.football-data.org/5335.png"
       },
       {
-        "id": 30,
+        "id": 28,
         "lg": "🇪🇸 西甲",
         "matchDay": "2026-12-13",
         "tm": "04:00",
@@ -694,7 +648,7 @@
         "aCrest": "https://crests.football-data.org/79.png"
       },
       {
-        "id": 31,
+        "id": 29,
         "lg": "🇪🇸 西甲",
         "matchDay": "2026-12-14",
         "tm": "04:00",
@@ -703,7 +657,7 @@
         "hCn": "RCD Espanyol de Barcelona",
         "aCn": "RC Celta de Vigo",
         "hr": 14,
-        "ar": 16,
+        "ar": 17,
         "odds": "待获取",
         "matchNum": "",
         "isLottery": false,
@@ -717,7 +671,7 @@
         "aCrest": "https://crests.football-data.org/558.png"
       },
       {
-        "id": 32,
+        "id": 30,
         "lg": "🇳🇱 荷甲",
         "matchDay": "2026-12-12",
         "tm": "04:00",
@@ -740,7 +694,7 @@
         "aCrest": "https://crests.football-data.org/670.png"
       },
       {
-        "id": 33,
+        "id": 31,
         "lg": "🇵🇹 葡超",
         "matchDay": "2026-12-14",
         "tm": "04:15",
@@ -763,7 +717,7 @@
         "aCrest": "https://crests.football-data.org/5613.png"
       },
       {
-        "id": 34,
+        "id": 32,
         "lg": "🇵🇹 葡超",
         "matchDay": "2026-12-12",
         "tm": "04:30",
@@ -786,7 +740,7 @@
         "aCrest": "https://crests.football-data.org/498.png"
       },
       {
-        "id": 35,
+        "id": 33,
         "lg": "🇵🇹 葡超",
         "matchDay": "2026-12-13",
         "tm": "04:30",
@@ -809,7 +763,7 @@
         "aCrest": "https://crests.football-data.org/9136.png"
       },
       {
-        "id": 36,
+        "id": 34,
         "lg": "🇳🇱 荷甲",
         "matchDay": "2026-12-13",
         "tm": "19:15",
@@ -832,7 +786,7 @@
         "aCrest": "https://crests.football-data.org/1912.png"
       },
       {
-        "id": 37,
+        "id": 35,
         "lg": "🇮🇹 意甲",
         "matchDay": "2026-12-13",
         "tm": "19:30",
@@ -855,99 +809,7 @@
         "aCrest": "https://crests.football-data.org/100.png"
       },
       {
-        "id": 38,
-        "lg": "🏴 英冠",
-        "matchDay": "2026-12-12",
-        "tm": "20:30",
-        "h": "Preston North End FC",
-        "a": "Middlesbrough FC",
-        "hCn": "Preston North End FC",
-        "aCn": "Middlesbrough FC",
-        "hr": 24,
-        "ar": 2,
-        "odds": "待获取",
-        "matchNum": "",
-        "isLottery": false,
-        "handicap": "",
-        "odds_hhad": "",
-        "h2h": "近期无交手记录",
-        "inj": "无关键伤停",
-        "fm": "主(DLLWD): 近5场1胜2平2负 | 客(WWLDW): 状态良好，近5场3胜1平1负",
-        "xp": "football-data.org",
-        "hCrest": "https://crests.football-data.org/1081.png",
-        "aCrest": "https://crests.football-data.org/343.png"
-      },
-      {
-        "id": 39,
-        "lg": "🏴 英冠",
-        "matchDay": "2026-12-12",
-        "tm": "20:30",
-        "h": "Queens Park Rangers FC",
-        "a": "Watford FC",
-        "hCn": "Queens Park Rangers FC",
-        "aCn": "Watford FC",
-        "hr": 10,
-        "ar": 21,
-        "odds": "待获取",
-        "matchNum": "",
-        "isLottery": false,
-        "handicap": "",
-        "odds_hhad": "",
-        "h2h": "近期无交手记录",
-        "inj": "无关键伤停",
-        "fm": "主(WLDWW): 状态良好，近5场3胜1平1负 | 客(LLWDL): 状态下滑，近5场1胜1平3负，客场疲软",
-        "xp": "football-data.org",
-        "hCrest": "https://crests.football-data.org/69.png",
-        "aCrest": "https://crests.football-data.org/346.png"
-      },
-      {
-        "id": 40,
-        "lg": "🏴 英冠",
-        "matchDay": "2026-12-12",
-        "tm": "20:30",
-        "h": "Stoke City FC",
-        "a": "West Bromwich Albion FC",
-        "hCn": "Stoke City FC",
-        "aCn": "West Bromwich Albion FC",
-        "hr": 4,
-        "ar": 3,
-        "odds": "待获取",
-        "matchNum": "",
-        "isLottery": false,
-        "handicap": "",
-        "odds_hhad": "",
-        "h2h": "近期无交手记录",
-        "inj": "无关键伤停",
-        "fm": "主(DWWWW): 状态火爆，近5场4胜1平0负 | 客(WDWDW): 状态良好，近5场3胜2平0负",
-        "xp": "football-data.org",
-        "hCrest": "https://crests.football-data.org/70.png",
-        "aCrest": "https://crests.football-data.org/74.png"
-      },
-      {
-        "id": 41,
-        "lg": "🇪🇸 西甲",
-        "matchDay": "2026-12-12",
-        "tm": "21:00",
-        "h": "Levante UD",
-        "a": "Deportivo Alavés",
-        "hCn": "Levante UD",
-        "aCn": "Deportivo Alavés",
-        "hr": 18,
-        "ar": 9,
-        "odds": "待获取",
-        "matchNum": "",
-        "isLottery": false,
-        "handicap": "",
-        "odds_hhad": "",
-        "h2h": "近期无交手记录",
-        "inj": "无关键伤停",
-        "fm": "主(LDWDL): 近5场1胜2平2负 | 客(WDWWL): 状态良好，近5场3胜1平1负，主场强势",
-        "xp": "football-data.org",
-        "hCrest": "https://crests.football-data.org/88.png",
-        "aCrest": "https://crests.football-data.org/263.png"
-      },
-      {
-        "id": 42,
+        "id": 36,
         "lg": "🇪🇸 西甲",
         "matchDay": "2026-12-13",
         "tm": "21:00",
@@ -970,7 +832,7 @@
         "aCrest": "https://crests.football-data.org/95.png"
       },
       {
-        "id": 43,
+        "id": 37,
         "lg": "🇳🇱 荷甲",
         "matchDay": "2026-12-13",
         "tm": "21:30",
@@ -993,7 +855,7 @@
         "aCrest": "https://crests.football-data.org/675.png"
       },
       {
-        "id": 44,
+        "id": 38,
         "lg": "🇳🇱 荷甲",
         "matchDay": "2026-12-13",
         "tm": "21:30",
@@ -1016,7 +878,7 @@
         "aCrest": "https://crests.football-data.org/680.png"
       },
       {
-        "id": 45,
+        "id": 39,
         "lg": "🏴 英超",
         "matchDay": "2026-12-13",
         "tm": "22:00",
@@ -1039,7 +901,7 @@
         "aCrest": "https://crests.football-data.org/351.png"
       },
       {
-        "id": 46,
+        "id": 40,
         "lg": "🏴 英超",
         "matchDay": "2026-12-13",
         "tm": "22:00",
@@ -1062,7 +924,7 @@
         "aCrest": "https://crests.football-data.org/62.png"
       },
       {
-        "id": 47,
+        "id": 41,
         "lg": "🏴 英超",
         "matchDay": "2026-12-13",
         "tm": "22:00",
@@ -1085,30 +947,7 @@
         "aCrest": "https://crests.football-data.org/bournemouth.png"
       },
       {
-        "id": 48,
-        "lg": "🇮🇹 意甲",
-        "matchDay": "2026-12-12",
-        "tm": "22:00",
-        "h": "Cagliari Calcio",
-        "a": "Venezia FC",
-        "hCn": "Cagliari Calcio",
-        "aCn": "Venezia FC",
-        "hr": 12,
-        "ar": 17,
-        "odds": "待获取",
-        "matchNum": "",
-        "isLottery": false,
-        "handicap": "",
-        "odds_hhad": "",
-        "h2h": "近期无交手记录",
-        "inj": "无关键伤停",
-        "fm": "主(WLWWW): 状态火爆，近5场4胜0平1负，客场强势 | 客(LLLLL): 状态低迷，近5场0胜0平5负",
-        "xp": "football-data.org",
-        "hCrest": "https://crests.football-data.org/104.png",
-        "aCrest": "https://crests.football-data.org/454.png"
-      },
-      {
-        "id": 49,
+        "id": 42,
         "lg": "🇮🇹 意甲",
         "matchDay": "2026-12-13",
         "tm": "22:00",
@@ -1131,7 +970,7 @@
         "aCrest": "https://crests.football-data.org/586.png"
       },
       {
-        "id": 50,
+        "id": 43,
         "lg": "🇫🇷 法甲",
         "matchDay": "2026-12-13",
         "tm": "22:00",
@@ -1154,7 +993,7 @@
         "aCrest": "https://crests.football-data.org/521.png"
       },
       {
-        "id": 51,
+        "id": 44,
         "lg": "🏴 英冠",
         "matchDay": "2026-12-13",
         "tm": "22:00",
@@ -1177,99 +1016,7 @@
         "aCrest": "https://crests.football-data.org/68.png"
       },
       {
-        "id": 52,
-        "lg": "🇩🇪 德甲",
-        "matchDay": "2026-12-12",
-        "tm": "22:30",
-        "h": "SC Paderborn 07",
-        "a": "SV 07 Elversberg",
-        "hCn": "SC Paderborn 07",
-        "aCn": "SV 07 Elversberg",
-        "hr": 13,
-        "ar": 10,
-        "odds": "待获取",
-        "matchNum": "",
-        "isLottery": false,
-        "handicap": "",
-        "odds_hhad": "",
-        "h2h": "近期无交手记录",
-        "inj": "无关键伤停",
-        "fm": "主(DLLWL): 状态下滑，近5场1胜1平3负 | 客(WWLDL): 近5场2胜1平2负",
-        "xp": "football-data.org",
-        "hCrest": "https://crests.football-data.org/29.png",
-        "aCrest": "https://crests.football-data.org/719.png"
-      },
-      {
-        "id": 53,
-        "lg": "🇩🇪 德甲",
-        "matchDay": "2026-12-12",
-        "tm": "22:30",
-        "h": "VfB Stuttgart",
-        "a": "1. FC Union Berlin",
-        "hCn": "VfB Stuttgart",
-        "aCn": "1. FC Union Berlin",
-        "hr": 12,
-        "ar": 17,
-        "odds": "待获取",
-        "matchNum": "",
-        "isLottery": false,
-        "handicap": "",
-        "odds_hhad": "",
-        "h2h": "近期无交手记录",
-        "inj": "无关键伤停",
-        "fm": "主(LWWLL): 状态下滑，近5场2胜0平3负 | 客(DLLLW): 状态下滑，近5场1胜1平3负",
-        "xp": "football-data.org",
-        "hCrest": "https://crests.football-data.org/10.png",
-        "aCrest": "https://crests.football-data.org/28.png"
-      },
-      {
-        "id": 54,
-        "lg": "🇩🇪 德甲",
-        "matchDay": "2026-12-12",
-        "tm": "22:30",
-        "h": "Borussia Dortmund",
-        "a": "FC Augsburg",
-        "hCn": "Borussia Dortmund",
-        "aCn": "FC Augsburg",
-        "hr": 1,
-        "ar": 8,
-        "odds": "待获取",
-        "matchNum": "",
-        "isLottery": false,
-        "handicap": "",
-        "odds_hhad": "",
-        "h2h": "近期无交手记录",
-        "inj": "无关键伤停",
-        "fm": "主(WWWWW): 状态火爆，近5场5胜0平0负，主场强势 | 客(WWDLD): 状态平稳，近5场2胜2平1负",
-        "xp": "football-data.org",
-        "hCrest": "https://crests.football-data.org/4.png",
-        "aCrest": "https://crests.football-data.org/16.png"
-      },
-      {
-        "id": 55,
-        "lg": "🇩🇪 德甲",
-        "matchDay": "2026-12-12",
-        "tm": "22:30",
-        "h": "1. FC Köln",
-        "a": "RB Leipzig",
-        "hCn": "1. FC Köln",
-        "aCn": "RB Leipzig",
-        "hr": 13,
-        "ar": 5,
-        "odds": "待获取",
-        "matchNum": "",
-        "isLottery": false,
-        "handicap": "",
-        "odds_hhad": "",
-        "h2h": "近期无交手记录",
-        "inj": "无关键伤停",
-        "fm": "主(WLDLW): 近5场2胜1平2负 | 客(WLLWL): 状态下滑，近5场2胜0平3负，客场疲软",
-        "xp": "football-data.org",
-        "hCrest": "https://crests.football-data.org/1.png",
-        "aCrest": "https://crests.football-data.org/721.png"
-      },
-      {
-        "id": 56,
+        "id": 45,
         "lg": "🇩🇪 德甲",
         "matchDay": "2026-12-13",
         "tm": "22:30",
@@ -1277,7 +1024,7 @@
         "a": "SC Freiburg",
         "hCn": "1. FSV Mainz 05",
         "aCn": "SC Freiburg",
-        "hr": 9,
+        "hr": 10,
         "ar": 4,
         "odds": "待获取",
         "matchNum": "",
@@ -1292,7 +1039,7 @@
         "aCrest": "https://crests.football-data.org/17.png"
       },
       {
-        "id": 57,
+        "id": 46,
         "lg": "🏴 英超",
         "matchDay": "2026-12-12",
         "tm": "23:00",
@@ -1315,7 +1062,7 @@
         "aCrest": "https://crests.football-data.org/67.png"
       },
       {
-        "id": 58,
+        "id": 47,
         "lg": "🏴 英超",
         "matchDay": "2026-12-12",
         "tm": "23:00",
@@ -1338,7 +1085,7 @@
         "aCrest": "https://crests.football-data.org/341.png"
       },
       {
-        "id": 59,
+        "id": 48,
         "lg": "🏴 英超",
         "matchDay": "2026-12-12",
         "tm": "23:00",
@@ -1361,7 +1108,7 @@
         "aCrest": "https://crests.football-data.org/402.png"
       },
       {
-        "id": 60,
+        "id": 49,
         "lg": "🏴 英冠",
         "matchDay": "2026-12-12",
         "tm": "23:00",
@@ -1384,7 +1131,7 @@
         "aCrest": "https://crests.football-data.org/72.png"
       },
       {
-        "id": 61,
+        "id": 50,
         "lg": "🏴 英冠",
         "matchDay": "2026-12-12",
         "tm": "23:00",
@@ -1407,7 +1154,7 @@
         "aCrest": "https://crests.football-data.org/387.png"
       },
       {
-        "id": 62,
+        "id": 51,
         "lg": "🏴 英冠",
         "matchDay": "2026-12-12",
         "tm": "23:00",
@@ -1430,7 +1177,7 @@
         "aCrest": "https://crests.football-data.org/342.png"
       },
       {
-        "id": 63,
+        "id": 52,
         "lg": "🏴 英冠",
         "matchDay": "2026-12-12",
         "tm": "23:00",
@@ -1453,7 +1200,7 @@
         "aCrest": "https://crests.football-data.org/332.png"
       },
       {
-        "id": 64,
+        "id": 53,
         "lg": "🏴 英冠",
         "matchDay": "2026-12-12",
         "tm": "23:00",
@@ -1461,7 +1208,7 @@
         "a": "Burnley FC",
         "hCn": "Sheffield United FC",
         "aCn": "Burnley FC",
-        "hr": 9,
+        "hr": 10,
         "ar": 22,
         "odds": "待获取",
         "matchNum": "",
@@ -1476,7 +1223,7 @@
         "aCrest": "https://crests.football-data.org/328.png"
       },
       {
-        "id": 65,
+        "id": 54,
         "lg": "🏴 英冠",
         "matchDay": "2026-12-12",
         "tm": "23:00",
@@ -1484,7 +1231,7 @@
         "a": "Millwall FC",
         "hCn": "Wolverhampton Wanderers FC",
         "aCn": "Millwall FC",
-        "hr": 1,
+        "hr": 2,
         "ar": 17,
         "odds": "待获取",
         "matchNum": "",
@@ -1499,7 +1246,7 @@
         "aCrest": "https://crests.football-data.org/384.png"
       },
       {
-        "id": 66,
+        "id": 55,
         "lg": "🏴 英冠",
         "matchDay": "2026-12-12",
         "tm": "23:00",
@@ -1522,7 +1269,7 @@
         "aCrest": "https://crests.football-data.org/340.png"
       },
       {
-        "id": 67,
+        "id": 56,
         "lg": "🇪🇸 西甲",
         "matchDay": "2026-12-12",
         "tm": "23:15",
@@ -1545,7 +1292,7 @@
         "aCrest": "https://crests.football-data.org/87.png"
       },
       {
-        "id": 68,
+        "id": 57,
         "lg": "🇪🇸 西甲",
         "matchDay": "2026-12-13",
         "tm": "23:15",
@@ -1568,7 +1315,7 @@
         "aCrest": "https://crests.football-data.org/77.png"
       },
       {
-        "id": 69,
+        "id": 58,
         "lg": "🇳🇱 荷甲",
         "matchDay": "2026-12-12",
         "tm": "23:30",
@@ -1591,7 +1338,7 @@
         "aCrest": "https://crests.football-data.org/1920.png"
       },
       {
-        "id": 70,
+        "id": 59,
         "lg": "🇵🇹 葡超",
         "matchDay": "2026-12-12",
         "tm": "23:30",
@@ -1614,7 +1361,7 @@
         "aCrest": "https://crests.football-data.org/5530.png"
       },
       {
-        "id": 71,
+        "id": 60,
         "lg": "🇵🇹 葡超",
         "matchDay": "2026-12-13",
         "tm": "23:30",
@@ -1637,7 +1384,7 @@
         "aCrest": "https://crests.football-data.org/5529.png"
       },
       {
-        "id": 72,
+        "id": 61,
         "lg": "🇵🇹 葡超",
         "matchDay": "2026-12-13",
         "tm": "23:30",
@@ -1660,7 +1407,7 @@
         "aCrest": "https://crests.football-data.org/5531.png"
       },
       {
-        "id": 73,
+        "id": 62,
         "lg": "🇳🇱 荷甲",
         "matchDay": "2026-12-13",
         "tm": "23:45",
@@ -1928,5 +1675,5 @@
     }
   ],
   "_lottery_count": 0,
-  "_total_count": 73
+  "_total_count": 62
 }
