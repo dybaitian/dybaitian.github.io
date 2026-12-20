@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-20 04:57",
+  "updated": "2026-12-20 12:10",
   "today": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "matches": [
       {
         "id": 1,
@@ -242,7 +242,7 @@
         "a": "SSC Napoli",
         "hCn": "Atalanta BC",
         "aCn": "SSC Napoli",
-        "hr": 9,
+        "hr": 8,
         "ar": 10,
         "odds": "待获取",
         "matchNum": "",
@@ -396,29 +396,6 @@
       },
       {
         "id": 18,
-        "lg": "🇳🇱 荷甲",
-        "matchDay": "2026-12-20",
-        "tm": "19:15",
-        "h": "NEC",
-        "a": "ADO Den Haag",
-        "hCn": "NEC",
-        "aCn": "ADO Den Haag",
-        "hr": 9,
-        "ar": 17,
-        "odds": "待获取",
-        "matchNum": "",
-        "isLottery": false,
-        "handicap": "",
-        "odds_hhad": "",
-        "h2h": "近期无交手记录",
-        "inj": "无关键伤停",
-        "fm": "主(LWWLD): 近5场2胜1平2负 | 客(LLLDL): 状态低迷，近5场0胜1平4负",
-        "xp": "football-data.org",
-        "hCrest": "https://crests.football-data.org/1915.png",
-        "aCrest": "https://crests.football-data.org/680.png"
-      },
-      {
-        "id": 19,
         "lg": "🇮🇹 意甲",
         "matchDay": "2026-12-20",
         "tm": "19:30",
@@ -426,8 +403,8 @@
         "a": "Bologna FC 1909",
         "hCn": "ACF Fiorentina",
         "aCn": "Bologna FC 1909",
-        "hr": 17,
-        "ar": 8,
+        "hr": 15,
+        "ar": 9,
         "odds": "待获取",
         "matchNum": "",
         "isLottery": false,
@@ -441,7 +418,7 @@
         "aCrest": "https://crests.football-data.org/103.png"
       },
       {
-        "id": 20,
+        "id": 19,
         "lg": "🇪🇸 西甲",
         "matchDay": "2026-12-20",
         "tm": "21:00",
@@ -464,7 +441,7 @@
         "aCrest": "https://crests.football-data.org/84.png"
       },
       {
-        "id": 21,
+        "id": 20,
         "lg": "🇳🇱 荷甲",
         "matchDay": "2026-12-20",
         "tm": "21:30",
@@ -473,7 +450,7 @@
         "hCn": "SC Cambuur-Leeuwarden",
         "aCn": "FC Groningen",
         "hr": 12,
-        "ar": 8,
+        "ar": 9,
         "odds": "待获取",
         "matchNum": "",
         "isLottery": false,
@@ -487,7 +464,7 @@
         "aCrest": "https://crests.football-data.org/677.png"
       },
       {
-        "id": 22,
+        "id": 21,
         "lg": "🇳🇱 荷甲",
         "matchDay": "2026-12-20",
         "tm": "21:30",
@@ -510,7 +487,7 @@
         "aCrest": "https://crests.football-data.org/666.png"
       },
       {
-        "id": 23,
+        "id": 22,
         "lg": "🏴 英超",
         "matchDay": "2026-12-20",
         "tm": "22:00",
@@ -533,7 +510,7 @@
         "aCrest": "https://crests.football-data.org/349.png"
       },
       {
-        "id": 24,
+        "id": 23,
         "lg": "🏴 英超",
         "matchDay": "2026-12-20",
         "tm": "22:00",
@@ -556,7 +533,7 @@
         "aCrest": "https://crests.football-data.org/62.png"
       },
       {
-        "id": 25,
+        "id": 24,
         "lg": "🏴 英超",
         "matchDay": "2026-12-20",
         "tm": "22:00",
@@ -579,7 +556,7 @@
         "aCrest": "https://crests.football-data.org/354.png"
       },
       {
-        "id": 26,
+        "id": 25,
         "lg": "🇮🇹 意甲",
         "matchDay": "2026-12-20",
         "tm": "22:00",
@@ -602,7 +579,7 @@
         "aCrest": "https://crests.football-data.org/104.png"
       },
       {
-        "id": 27,
+        "id": 26,
         "lg": "🇮🇹 意甲",
         "matchDay": "2026-12-20",
         "tm": "22:00",
@@ -625,7 +602,7 @@
         "aCrest": "https://crests.football-data.org/5911.png"
       },
       {
-        "id": 28,
+        "id": 27,
         "lg": "🇩🇪 德甲",
         "matchDay": "2026-12-20",
         "tm": "22:30",
@@ -648,7 +625,7 @@
         "aCrest": "https://crests.football-data.org/10.png"
       },
       {
-        "id": 29,
+        "id": 28,
         "lg": "🇪🇸 西甲",
         "matchDay": "2026-12-20",
         "tm": "23:15",
@@ -671,7 +648,7 @@
         "aCrest": "https://crests.football-data.org/78.png"
       },
       {
-        "id": 30,
+        "id": 29,
         "lg": "🇵🇹 葡超",
         "matchDay": "2026-12-20",
         "tm": "23:30",
@@ -694,7 +671,7 @@
         "aCrest": "https://crests.football-data.org/583.png"
       },
       {
-        "id": 31,
+        "id": 30,
         "lg": "🇳🇱 荷甲",
         "matchDay": "2026-12-20",
         "tm": "23:45",
@@ -962,5 +939,5 @@
     }
   ],
   "_lottery_count": 0,
-  "_total_count": 31
+  "_total_count": 30
 }
