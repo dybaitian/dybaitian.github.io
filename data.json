@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22 16:47",
+  "updated": "2026-12-22 23:05",
   "today": {
     "date": "2026-12-22",
     "matches": [
@@ -51,29 +51,6 @@
       },
       {
         "id": 3,
-        "lg": "🇵🇹 葡超",
-        "matchDay": "2026-12-22",
-        "tm": "02:45",
-        "h": "Sporting Clube de Braga",
-        "a": "Académico de Viseu FC",
-        "hCn": "Sporting Clube de Braga",
-        "aCn": "Académico de Viseu FC",
-        "hr": 7,
-        "ar": 8,
-        "odds": "待获取",
-        "matchNum": "",
-        "isLottery": false,
-        "handicap": "",
-        "odds_hhad": "",
-        "h2h": "近期无交手记录",
-        "inj": "无关键伤停",
-        "fm": "主(DWWLW): 状态良好，近5场3胜1平1负 | 客(DLDLW): 近5场1胜2平2负",
-        "xp": "football-data.org",
-        "hCrest": "https://crests.football-data.org/5613.png",
-        "aCrest": "https://crests.football-data.org/5527.png"
-      },
-      {
-        "id": 4,
         "lg": "🏴 英超",
         "matchDay": "2026-12-27",
         "tm": "03:00",
@@ -96,7 +73,7 @@
         "aCrest": "https://crests.football-data.org/57.png"
       },
       {
-        "id": 5,
+        "id": 4,
         "lg": "🏴 英超",
         "matchDay": "2026-12-26",
         "tm": "04:00",
@@ -119,30 +96,7 @@
         "aCrest": "https://crests.football-data.org/65.png"
       },
       {
-        "id": 6,
-        "lg": "🇵🇹 葡超",
-        "matchDay": "2026-12-22",
-        "tm": "04:45",
-        "h": "Sporting Clube de Portugal",
-        "a": "GD Estoril Praia",
-        "hCn": "Sporting Clube de Portugal",
-        "aCn": "GD Estoril Praia",
-        "hr": 3,
-        "ar": 18,
-        "odds": "待获取",
-        "matchNum": "",
-        "isLottery": false,
-        "handicap": "",
-        "odds_hhad": "",
-        "h2h": "近期无交手记录",
-        "inj": "无关键伤停",
-        "fm": "主(DWWWW): 状态火爆，近5场4胜1平0负，主场强势 | 客(DLLLD): 状态下滑，近5场0胜2平3负",
-        "xp": "football-data.org",
-        "hCrest": "https://crests.football-data.org/498.png",
-        "aCrest": "https://crests.football-data.org/582.png"
-      },
-      {
-        "id": 7,
+        "id": 5,
         "lg": "🏴 英超",
         "matchDay": "2026-12-26",
         "tm": "20:30",
@@ -165,7 +119,7 @@
         "aCrest": "https://crests.football-data.org/341.png"
       },
       {
-        "id": 8,
+        "id": 6,
         "lg": "🏴 英冠",
         "matchDay": "2026-12-26",
         "tm": "20:30",
@@ -188,7 +142,7 @@
         "aCrest": "https://crests.football-data.org/328.png"
       },
       {
-        "id": 9,
+        "id": 7,
         "lg": "🏴 英冠",
         "matchDay": "2026-12-26",
         "tm": "20:30",
@@ -211,7 +165,7 @@
         "aCrest": "https://crests.football-data.org/343.png"
       },
       {
-        "id": 10,
+        "id": 8,
         "lg": "🏴 英超",
         "matchDay": "2026-12-27",
         "tm": "22:00",
@@ -234,7 +188,7 @@
         "aCrest": "https://crests.football-data.org/61.png"
       },
       {
-        "id": 11,
+        "id": 9,
         "lg": "🏴 英超",
         "matchDay": "2026-12-26",
         "tm": "23:00",
@@ -257,7 +211,7 @@
         "aCrest": "https://crests.football-data.org/71.png"
       },
       {
-        "id": 12,
+        "id": 10,
         "lg": "🏴 英超",
         "matchDay": "2026-12-26",
         "tm": "23:00",
@@ -280,7 +234,7 @@
         "aCrest": "https://crests.football-data.org/397.png"
       },
       {
-        "id": 13,
+        "id": 11,
         "lg": "🏴 英超",
         "matchDay": "2026-12-26",
         "tm": "23:00",
@@ -303,7 +257,7 @@
         "aCrest": "https://crests.football-data.org/bournemouth.png"
       },
       {
-        "id": 14,
+        "id": 12,
         "lg": "🏴 英超",
         "matchDay": "2026-12-26",
         "tm": "23:00",
@@ -326,7 +280,7 @@
         "aCrest": "https://crests.football-data.org/402.png"
       },
       {
-        "id": 15,
+        "id": 13,
         "lg": "🏴 英冠",
         "matchDay": "2026-12-26",
         "tm": "23:00",
@@ -349,7 +303,7 @@
         "aCrest": "https://crests.football-data.org/346.png"
       },
       {
-        "id": 16,
+        "id": 14,
         "lg": "🏴 英冠",
         "matchDay": "2026-12-26",
         "tm": "23:00",
@@ -372,7 +326,7 @@
         "aCrest": "https://crests.football-data.org/332.png"
       },
       {
-        "id": 17,
+        "id": 15,
         "lg": "🏴 英冠",
         "matchDay": "2026-12-26",
         "tm": "23:00",
@@ -395,7 +349,7 @@
         "aCrest": "https://crests.football-data.org/68.png"
       },
       {
-        "id": 18,
+        "id": 16,
         "lg": "🏴 英冠",
         "matchDay": "2026-12-26",
         "tm": "23:00",
@@ -418,7 +372,7 @@
         "aCrest": "https://crests.football-data.org/72.png"
       },
       {
-        "id": 19,
+        "id": 17,
         "lg": "🏴 英冠",
         "matchDay": "2026-12-26",
         "tm": "23:00",
@@ -441,7 +395,7 @@
         "aCrest": "https://crests.football-data.org/387.png"
       },
       {
-        "id": 20,
+        "id": 18,
         "lg": "🏴 英冠",
         "matchDay": "2026-12-26",
         "tm": "23:00",
@@ -464,7 +418,7 @@
         "aCrest": "https://crests.football-data.org/404.png"
       },
       {
-        "id": 21,
+        "id": 19,
         "lg": "🏴 英冠",
         "matchDay": "2026-12-26",
         "tm": "23:00",
@@ -487,7 +441,7 @@
         "aCrest": "https://crests.football-data.org/384.png"
       },
       {
-        "id": 22,
+        "id": 20,
         "lg": "🏴 英冠",
         "matchDay": "2026-12-26",
         "tm": "23:00",
@@ -510,7 +464,7 @@
         "aCrest": "https://crests.football-data.org/74.png"
       },
       {
-        "id": 23,
+        "id": 21,
         "lg": "🏴 英冠",
         "matchDay": "2026-12-26",
         "tm": "23:00",
@@ -533,7 +487,7 @@
         "aCrest": "https://crests.football-data.org/342.png"
       },
       {
-        "id": 24,
+        "id": 22,
         "lg": "🏴 英冠",
         "matchDay": "2026-12-26",
         "tm": "23:00",
@@ -556,7 +510,7 @@
         "aCrest": "https://crests.football-data.org/340.png"
       },
       {
-        "id": 25,
+        "id": 23,
         "lg": "🇵🇹 葡超",
         "matchDay": "2026-12-27",
         "tm": "23:30",
@@ -824,5 +778,5 @@
     }
   ],
   "_lottery_count": 0,
-  "_total_count": 25
+  "_total_count": 23
 }
