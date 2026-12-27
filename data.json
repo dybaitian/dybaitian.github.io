@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 13:10",
+  "updated": "2026-12-27 19:47",
   "today": {
     "date": "2026-12-27",
     "matches": [
@@ -12,7 +12,7 @@
         "a": "Nottingham Forest FC",
         "hCn": "Manchester United FC",
         "aCn": "Nottingham Forest FC",
-        "hr": 20,
+        "hr": 17,
         "ar": 13,
         "odds": "待获取",
         "matchNum": "",
@@ -173,7 +173,7 @@
         "a": "Leeds United FC",
         "hCn": "Hull City AFC",
         "aCn": "Leeds United FC",
-        "hr": 8,
+        "hr": 9,
         "ar": 6,
         "odds": "待获取",
         "matchNum": "",
@@ -219,7 +219,7 @@
         "a": "Arsenal FC",
         "hCn": "Fulham FC",
         "aCn": "Arsenal FC",
-        "hr": 17,
+        "hr": 18,
         "ar": 1,
         "odds": "待获取",
         "matchNum": "",
@@ -265,7 +265,7 @@
         "a": "Nottingham Forest FC",
         "hCn": "Newcastle United FC",
         "aCn": "Nottingham Forest FC",
-        "hr": 9,
+        "hr": 10,
         "ar": 13,
         "odds": "待获取",
         "matchNum": "",
@@ -288,7 +288,7 @@
         "a": "Sunderland AFC",
         "hCn": "Manchester United FC",
         "aCn": "Sunderland AFC",
-        "hr": 20,
+        "hr": 17,
         "ar": 15,
         "odds": "待获取",
         "matchNum": "",
@@ -633,8 +633,8 @@
         "a": "Chelsea FC",
         "hCn": "Ipswich Town FC",
         "aCn": "Chelsea FC",
-        "hr": 18,
-        "ar": 10,
+        "hr": 20,
+        "ar": 8,
         "odds": "待获取",
         "matchNum": "",
         "isLottery": false,
@@ -772,7 +772,7 @@
         "hCn": "Coventry City FC",
         "aCn": "Chelsea FC",
         "hr": 16,
-        "ar": 10,
+        "ar": 8,
         "odds": "待获取",
         "matchNum": "",
         "isLottery": false,
@@ -1014,29 +1014,6 @@
         "xp": "football-data.org",
         "hCrest": "https://crests.football-data.org/387.png",
         "aCrest": "https://crests.football-data.org/563.png"
-      },
-      {
-        "id": 45,
-        "lg": "🇵🇹 葡超",
-        "matchDay": "2026-12-27",
-        "tm": "23:30",
-        "h": "CD Santa Clara",
-        "a": "CF Estrela da Amadora",
-        "hCn": "CD Santa Clara",
-        "aCn": "CF Estrela da Amadora",
-        "hr": 4,
-        "ar": 14,
-        "odds": "待获取",
-        "matchNum": "",
-        "isLottery": false,
-        "handicap": "",
-        "odds_hhad": "",
-        "h2h": "近期无交手记录",
-        "inj": "无关键伤停",
-        "fm": "主(DWWDW): 状态良好，近5场3胜2平0负 | 客(DDWDW): 状态平稳，近5场2胜3平0负",
-        "xp": "football-data.org",
-        "hCrest": "https://crests.football-data.org/5530.png",
-        "aCrest": "https://crests.football-data.org/9136.png"
       }
     ]
   },
@@ -1284,5 +1261,5 @@
     }
   ],
   "_lottery_count": 0,
-  "_total_count": 45
+  "_total_count": 44
 }
