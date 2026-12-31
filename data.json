@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-31 06:18",
+  "updated": "2026-12-31 14:36",
   "today": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "matches": [
       {
         "id": 1,
@@ -166,6 +166,52 @@
       },
       {
         "id": 8,
+        "lg": "🇮🇹 意甲",
+        "matchDay": "2027-01-05",
+        "tm": "01:30",
+        "h": "Genoa CFC",
+        "a": "AC Monza",
+        "hCn": "Genoa CFC",
+        "aCn": "AC Monza",
+        "hr": 14,
+        "ar": 12,
+        "odds": "待获取",
+        "matchNum": "",
+        "isLottery": false,
+        "handicap": "",
+        "odds_hhad": "",
+        "h2h": "近期无交手记录",
+        "inj": "无关键伤停",
+        "fm": "主(LLLDL): 状态低迷，近5场0胜1平4负 | 客(LLDLW): 状态下滑，近5场1胜1平3负",
+        "xp": "football-data.org",
+        "hCrest": "https://crests.football-data.org/107.png",
+        "aCrest": "https://crests.football-data.org/5911.png"
+      },
+      {
+        "id": 9,
+        "lg": "🇮🇹 意甲",
+        "matchDay": "2027-01-05",
+        "tm": "01:30",
+        "h": "Venezia FC",
+        "a": "AS Roma",
+        "hCn": "Venezia FC",
+        "aCn": "AS Roma",
+        "hr": 19,
+        "ar": 4,
+        "odds": "待获取",
+        "matchNum": "",
+        "isLottery": false,
+        "handicap": "",
+        "odds_hhad": "",
+        "h2h": "近期无交手记录",
+        "inj": "无关键伤停",
+        "fm": "主(LLLLL): 状态低迷，近5场0胜0平5负 | 客(WWWDW): 状态火爆，近5场4胜1平0负",
+        "xp": "football-data.org",
+        "hCrest": "https://crests.football-data.org/454.png",
+        "aCrest": "https://crests.football-data.org/100.png"
+      },
+      {
+        "id": 10,
         "lg": "🇪🇸 西甲",
         "matchDay": "2027-01-02",
         "tm": "01:30",
@@ -188,7 +234,7 @@
         "aCrest": "https://crests.football-data.org/79.png"
       },
       {
-        "id": 9,
+        "id": 11,
         "lg": "🇪🇸 西甲",
         "matchDay": "2027-01-03",
         "tm": "01:30",
@@ -211,7 +257,7 @@
         "aCrest": "https://crests.football-data.org/77.png"
       },
       {
-        "id": 10,
+        "id": 12,
         "lg": "🇪🇸 西甲",
         "matchDay": "2027-01-03",
         "tm": "01:30",
@@ -234,7 +280,7 @@
         "aCrest": "https://crests.football-data.org/285.png"
       },
       {
-        "id": 11,
+        "id": 13,
         "lg": "🏴 英冠",
         "matchDay": "2027-01-01",
         "tm": "01:30",
@@ -257,7 +303,99 @@
         "aCrest": "https://crests.football-data.org/356.png"
       },
       {
-        "id": 12,
+        "id": 14,
+        "lg": "🏴 英超",
+        "matchDay": "2027-01-05",
+        "tm": "03:30",
+        "h": "Arsenal FC",
+        "a": "Brentford FC",
+        "hCn": "Arsenal FC",
+        "aCn": "Brentford FC",
+        "hr": 1,
+        "ar": 6,
+        "odds": "待获取",
+        "matchNum": "",
+        "isLottery": false,
+        "handicap": "",
+        "odds_hhad": "",
+        "h2h": "近期无交手记录",
+        "inj": "无关键伤停",
+        "fm": "主(WWWWW): 状态火爆，近5场5胜0平0负，客场强势 | 客(WDDDW): 状态平稳，近5场2胜3平0负",
+        "xp": "football-data.org",
+        "hCrest": "https://crests.football-data.org/57.png",
+        "aCrest": "https://crests.football-data.org/402.png"
+      },
+      {
+        "id": 15,
+        "lg": "🏴 英超",
+        "matchDay": "2027-01-05",
+        "tm": "03:30",
+        "h": "Brighton & Hove Albion FC",
+        "a": "AFC Bournemouth",
+        "hCn": "Brighton & Hove Albion FC",
+        "aCn": "AFC Bournemouth",
+        "hr": 3,
+        "ar": 10,
+        "odds": "待获取",
+        "matchNum": "",
+        "isLottery": false,
+        "handicap": "",
+        "odds_hhad": "",
+        "h2h": "近期无交手记录",
+        "inj": "无关键伤停",
+        "fm": "主(WLDWW): 状态良好，近5场3胜1平1负 | 客(LDDDL): 近5场0胜3平2负",
+        "xp": "football-data.org",
+        "hCrest": "https://crests.football-data.org/397.png",
+        "aCrest": "https://crests.football-data.org/bournemouth.png"
+      },
+      {
+        "id": 16,
+        "lg": "🏴 英超",
+        "matchDay": "2027-01-05",
+        "tm": "03:30",
+        "h": "Nottingham Forest FC",
+        "a": "Hull City AFC",
+        "hCn": "Nottingham Forest FC",
+        "aCn": "Hull City AFC",
+        "hr": 13,
+        "ar": 11,
+        "odds": "待获取",
+        "matchNum": "",
+        "isLottery": false,
+        "handicap": "",
+        "odds_hhad": "",
+        "h2h": "近期无交手记录",
+        "inj": "无关键伤停",
+        "fm": "主(LDDWL): 近5场1胜2平2负 | 客(WWDDL): 状态平稳，近5场2胜2平1负",
+        "xp": "football-data.org",
+        "hCrest": "https://crests.football-data.org/351.png",
+        "aCrest": "https://crests.football-data.org/322.png"
+      },
+      {
+        "id": 17,
+        "lg": "🏴 英超",
+        "matchDay": "2027-01-05",
+        "tm": "03:30",
+        "h": "Everton FC",
+        "a": "Aston Villa FC",
+        "hCn": "Everton FC",
+        "aCn": "Aston Villa FC",
+        "hr": 14,
+        "ar": 8,
+        "odds": "待获取",
+        "matchNum": "",
+        "isLottery": false,
+        "handicap": "",
+        "odds_hhad": "",
+        "h2h": "近期无交手记录",
+        "inj": "无关键伤停",
+        "fm": "主(WDDDW): 状态平稳，近5场2胜3平0负 | 客(LLDWL): 状态下滑，近5场1胜1平3负",
+        "xp": "football-data.org",
+        "hCrest": "https://crests.football-data.org/62.png",
+        "aCrest": "https://crests.football-data.org/58.png"
+      },
+      {
+        "id": 18,
         "lg": "🇮🇹 意甲",
         "matchDay": "2027-01-02",
         "tm": "03:45",
@@ -280,7 +418,7 @@
         "aCrest": "https://crests.football-data.org/98.png"
       },
       {
-        "id": 13,
+        "id": 19,
         "lg": "🇮🇹 意甲",
         "matchDay": "2027-01-03",
         "tm": "03:45",
@@ -303,7 +441,30 @@
         "aCrest": "https://crests.football-data.org/109.png"
       },
       {
-        "id": 14,
+        "id": 20,
+        "lg": "🇮🇹 意甲",
+        "matchDay": "2027-01-05",
+        "tm": "03:45",
+        "h": "AC Milan",
+        "a": "ACF Fiorentina",
+        "hCn": "AC Milan",
+        "aCn": "ACF Fiorentina",
+        "hr": 3,
+        "ar": 17,
+        "odds": "待获取",
+        "matchNum": "",
+        "isLottery": false,
+        "handicap": "",
+        "odds_hhad": "",
+        "h2h": "近期无交手记录",
+        "inj": "无关键伤停",
+        "fm": "主(WWDDW): 状态良好，近5场3胜2平0负 | 客(LLLWD): 状态下滑，近5场1胜1平3负",
+        "xp": "football-data.org",
+        "hCrest": "https://crests.football-data.org/98.png",
+        "aCrest": "https://crests.football-data.org/99.png"
+      },
+      {
+        "id": 21,
         "lg": "🇫🇷 法甲",
         "matchDay": "2027-01-03",
         "tm": "03:45",
@@ -326,7 +487,7 @@
         "aCrest": "https://crests.football-data.org/524.png"
       },
       {
-        "id": 15,
+        "id": 22,
         "lg": "🏴 英超",
         "matchDay": "2027-01-01",
         "tm": "04:00",
@@ -349,7 +510,7 @@
         "aCrest": "https://crests.football-data.org/62.png"
       },
       {
-        "id": 16,
+        "id": 23,
         "lg": "🇪🇸 西甲",
         "matchDay": "2027-01-02",
         "tm": "04:00",
@@ -372,7 +533,7 @@
         "aCrest": "https://crests.football-data.org/81.png"
       },
       {
-        "id": 17,
+        "id": 24,
         "lg": "🇪🇸 西甲",
         "matchDay": "2027-01-03",
         "tm": "04:00",
@@ -395,7 +556,7 @@
         "aCrest": "https://crests.football-data.org/560.png"
       },
       {
-        "id": 18,
+        "id": 25,
         "lg": "🇪🇸 西甲",
         "matchDay": "2027-01-04",
         "tm": "04:00",
@@ -418,7 +579,7 @@
         "aCrest": "https://crests.football-data.org/263.png"
       },
       {
-        "id": 19,
+        "id": 26,
         "lg": "🇫🇷 法甲",
         "matchDay": "2027-01-02",
         "tm": "04:00",
@@ -441,7 +602,7 @@
         "aCrest": "https://crests.football-data.org/529.png"
       },
       {
-        "id": 20,
+        "id": 27,
         "lg": "🇫🇷 法甲",
         "matchDay": "2027-01-02",
         "tm": "04:00",
@@ -464,7 +625,7 @@
         "aCrest": "https://crests.football-data.org/532.png"
       },
       {
-        "id": 21,
+        "id": 28,
         "lg": "🇫🇷 法甲",
         "matchDay": "2027-01-02",
         "tm": "04:00",
@@ -487,7 +648,7 @@
         "aCrest": "https://crests.football-data.org/522.png"
       },
       {
-        "id": 22,
+        "id": 29,
         "lg": "🇫🇷 法甲",
         "matchDay": "2027-01-02",
         "tm": "04:00",
@@ -510,7 +671,30 @@
         "aCrest": "https://crests.football-data.org/519.png"
       },
       {
-        "id": 23,
+        "id": 30,
+        "lg": "🏴 英超",
+        "matchDay": "2027-01-05",
+        "tm": "04:15",
+        "h": "Sunderland AFC",
+        "a": "Liverpool FC",
+        "hCn": "Sunderland AFC",
+        "aCn": "Liverpool FC",
+        "hr": 16,
+        "ar": 4,
+        "odds": "待获取",
+        "matchNum": "",
+        "isLottery": false,
+        "handicap": "",
+        "odds_hhad": "",
+        "h2h": "近期无交手记录",
+        "inj": "无关键伤停",
+        "fm": "主(LWDLL): 状态下滑，近5场1胜1平3负 | 客(DDWWD): 状态平稳，近5场2胜3平0负",
+        "xp": "football-data.org",
+        "hCrest": "https://crests.football-data.org/71.png",
+        "aCrest": "https://crests.football-data.org/64.png"
+      },
+      {
+        "id": 31,
         "lg": "🇵🇹 葡超",
         "matchDay": "2027-01-04",
         "tm": "04:15",
@@ -533,7 +717,7 @@
         "aCrest": "https://crests.football-data.org/5575.png"
       },
       {
-        "id": 24,
+        "id": 32,
         "lg": "🇵🇹 葡超",
         "matchDay": "2027-01-02",
         "tm": "04:30",
@@ -556,7 +740,7 @@
         "aCrest": "https://crests.football-data.org/5530.png"
       },
       {
-        "id": 25,
+        "id": 33,
         "lg": "🇵🇹 葡超",
         "matchDay": "2027-01-03",
         "tm": "04:30",
@@ -579,7 +763,7 @@
         "aCrest": "https://crests.football-data.org/496.png"
       },
       {
-        "id": 26,
+        "id": 34,
         "lg": "🇮🇹 意甲",
         "matchDay": "2027-01-02",
         "tm": "19:30",
@@ -602,7 +786,7 @@
         "aCrest": "https://crests.football-data.org/107.png"
       },
       {
-        "id": 27,
+        "id": 35,
         "lg": "🇮🇹 意甲",
         "matchDay": "2027-01-03",
         "tm": "19:30",
@@ -625,7 +809,7 @@
         "aCrest": "https://crests.football-data.org/471.png"
       },
       {
-        "id": 28,
+        "id": 36,
         "lg": "🏴 英超",
         "matchDay": "2027-01-02",
         "tm": "20:30",
@@ -648,7 +832,7 @@
         "aCrest": "https://crests.football-data.org/66.png"
       },
       {
-        "id": 29,
+        "id": 37,
         "lg": "🏴 英冠",
         "matchDay": "2027-01-01",
         "tm": "20:30",
@@ -671,7 +855,7 @@
         "aCrest": "https://crests.football-data.org/76.png"
       },
       {
-        "id": 30,
+        "id": 38,
         "lg": "🇪🇸 西甲",
         "matchDay": "2027-01-02",
         "tm": "21:00",
@@ -694,7 +878,7 @@
         "aCrest": "https://crests.football-data.org/78.png"
       },
       {
-        "id": 31,
+        "id": 39,
         "lg": "🇪🇸 西甲",
         "matchDay": "2027-01-03",
         "tm": "21:00",
@@ -717,7 +901,7 @@
         "aCrest": "https://crests.football-data.org/559.png"
       },
       {
-        "id": 32,
+        "id": 40,
         "lg": "🏴 英超",
         "matchDay": "2027-01-03",
         "tm": "22:00",
@@ -740,7 +924,7 @@
         "aCrest": "https://crests.football-data.org/67.png"
       },
       {
-        "id": 33,
+        "id": 41,
         "lg": "🇮🇹 意甲",
         "matchDay": "2027-01-02",
         "tm": "22:00",
@@ -763,7 +947,7 @@
         "aCrest": "https://crests.football-data.org/454.png"
       },
       {
-        "id": 34,
+        "id": 42,
         "lg": "🇮🇹 意甲",
         "matchDay": "2027-01-02",
         "tm": "22:00",
@@ -786,7 +970,7 @@
         "aCrest": "https://crests.football-data.org/110.png"
       },
       {
-        "id": 35,
+        "id": 43,
         "lg": "🇮🇹 意甲",
         "matchDay": "2027-01-03",
         "tm": "22:00",
@@ -809,7 +993,7 @@
         "aCrest": "https://crests.football-data.org/102.png"
       },
       {
-        "id": 36,
+        "id": 44,
         "lg": "🇮🇹 意甲",
         "matchDay": "2027-01-03",
         "tm": "22:00",
@@ -832,7 +1016,7 @@
         "aCrest": "https://crests.football-data.org/5890.png"
       },
       {
-        "id": 37,
+        "id": 45,
         "lg": "🇫🇷 法甲",
         "matchDay": "2027-01-03",
         "tm": "22:00",
@@ -855,7 +1039,7 @@
         "aCrest": "https://crests.football-data.org/523.png"
       },
       {
-        "id": 38,
+        "id": 46,
         "lg": "🏴 英超",
         "matchDay": "2027-01-02",
         "tm": "23:00",
@@ -878,7 +1062,7 @@
         "aCrest": "https://crests.football-data.org/354.png"
       },
       {
-        "id": 39,
+        "id": 47,
         "lg": "🏴 英超",
         "matchDay": "2027-01-02",
         "tm": "23:00",
@@ -901,7 +1085,7 @@
         "aCrest": "https://crests.football-data.org/349.png"
       },
       {
-        "id": 40,
+        "id": 48,
         "lg": "🏴 英超",
         "matchDay": "2027-01-02",
         "tm": "23:00",
@@ -924,7 +1108,7 @@
         "aCrest": "https://crests.football-data.org/322.png"
       },
       {
-        "id": 41,
+        "id": 49,
         "lg": "🏴 英超",
         "matchDay": "2027-01-02",
         "tm": "23:00",
@@ -947,7 +1131,7 @@
         "aCrest": "https://crests.football-data.org/1076.png"
       },
       {
-        "id": 42,
+        "id": 50,
         "lg": "🏴 英超",
         "matchDay": "2027-01-02",
         "tm": "23:00",
@@ -970,7 +1154,7 @@
         "aCrest": "https://crests.football-data.org/63.png"
       },
       {
-        "id": 43,
+        "id": 51,
         "lg": "🏴 英冠",
         "matchDay": "2027-01-01",
         "tm": "23:00",
@@ -993,7 +1177,7 @@
         "aCrest": "https://crests.football-data.org/1081.png"
       },
       {
-        "id": 44,
+        "id": 52,
         "lg": "🏴 英冠",
         "matchDay": "2027-01-01",
         "tm": "23:00",
@@ -1016,7 +1200,7 @@
         "aCrest": "https://crests.football-data.org/715.png"
       },
       {
-        "id": 45,
+        "id": 53,
         "lg": "🏴 英冠",
         "matchDay": "2027-01-01",
         "tm": "23:00",
@@ -1039,7 +1223,7 @@
         "aCrest": "https://crests.football-data.org/69.png"
       },
       {
-        "id": 46,
+        "id": 54,
         "lg": "🏴 英冠",
         "matchDay": "2027-01-01",
         "tm": "23:00",
@@ -1062,7 +1246,7 @@
         "aCrest": "https://crests.football-data.org/59.png"
       },
       {
-        "id": 47,
+        "id": 55,
         "lg": "🏴 英冠",
         "matchDay": "2027-01-01",
         "tm": "23:00",
@@ -1085,7 +1269,7 @@
         "aCrest": "https://crests.football-data.org/325.png"
       },
       {
-        "id": 48,
+        "id": 56,
         "lg": "🏴 英冠",
         "matchDay": "2027-01-01",
         "tm": "23:00",
@@ -1108,7 +1292,7 @@
         "aCrest": "https://crests.football-data.org/70.png"
       },
       {
-        "id": 49,
+        "id": 57,
         "lg": "🏴 英冠",
         "matchDay": "2027-01-01",
         "tm": "23:00",
@@ -1131,7 +1315,7 @@
         "aCrest": "https://crests.football-data.org/1126.png"
       },
       {
-        "id": 50,
+        "id": 58,
         "lg": "🏴 英冠",
         "matchDay": "2027-01-01",
         "tm": "23:00",
@@ -1154,7 +1338,7 @@
         "aCrest": "https://crests.football-data.org/348.png"
       },
       {
-        "id": 51,
+        "id": 59,
         "lg": "🏴 英冠",
         "matchDay": "2027-01-01",
         "tm": "23:00",
@@ -1177,7 +1361,7 @@
         "aCrest": "https://crests.football-data.org/60.png"
       },
       {
-        "id": 52,
+        "id": 60,
         "lg": "🏴 英冠",
         "matchDay": "2027-01-01",
         "tm": "23:00",
@@ -1200,7 +1384,7 @@
         "aCrest": "https://crests.football-data.org/563.png"
       },
       {
-        "id": 53,
+        "id": 61,
         "lg": "🇪🇸 西甲",
         "matchDay": "2027-01-02",
         "tm": "23:15",
@@ -1223,7 +1407,7 @@
         "aCrest": "https://crests.football-data.org/95.png"
       },
       {
-        "id": 54,
+        "id": 62,
         "lg": "🇪🇸 西甲",
         "matchDay": "2027-01-03",
         "tm": "23:15",
@@ -1246,7 +1430,7 @@
         "aCrest": "https://crests.football-data.org/82.png"
       },
       {
-        "id": 55,
+        "id": 63,
         "lg": "🇵🇹 葡超",
         "matchDay": "2027-01-03",
         "tm": "23:30",
@@ -1514,5 +1698,5 @@
     }
   ],
   "_lottery_count": 0,
-  "_total_count": 55
+  "_total_count": 63
 }
