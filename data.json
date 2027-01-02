@@ -1,7 +1,7 @@
 {
-  "updated": "2027-01-02 06:07",
+  "updated": "2027-01-02 13:42",
   "today": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "matches": [
       {
         "id": 1,
@@ -81,7 +81,7 @@
         "a": "Tottenham Hotspur FC",
         "hCn": "Manchester City FC",
         "aCn": "Tottenham Hotspur FC",
-        "hr": 2,
+        "hr": 3,
         "ar": 12,
         "odds": "待获取",
         "matchNum": "",
@@ -197,7 +197,7 @@
         "hCn": "Genoa CFC",
         "aCn": "AC Monza",
         "hr": 14,
-        "ar": 12,
+        "ar": 13,
         "odds": "待获取",
         "matchNum": "",
         "isLottery": false,
@@ -235,6 +235,29 @@
       },
       {
         "id": 11,
+        "lg": "🇮🇹 意甲",
+        "matchDay": "2027-01-07",
+        "tm": "01:30",
+        "h": "US Sassuolo Calcio",
+        "a": "Udinese Calcio",
+        "hCn": "US Sassuolo Calcio",
+        "aCn": "Udinese Calcio",
+        "hr": 15,
+        "ar": 18,
+        "odds": "待获取",
+        "matchNum": "",
+        "isLottery": false,
+        "handicap": "",
+        "odds_hhad": "",
+        "h2h": "近期无交手记录",
+        "inj": "无关键伤停",
+        "fm": "主(LWDWL): 近5场2胜1平2负 | 客(DWLLL): 状态下滑，近5场1胜1平3负",
+        "xp": "football-data.org",
+        "hCrest": "https://crests.football-data.org/471.png",
+        "aCrest": "https://crests.football-data.org/115.png"
+      },
+      {
+        "id": 12,
         "lg": "🇪🇸 西甲",
         "matchDay": "2027-01-02",
         "tm": "01:30",
@@ -257,7 +280,7 @@
         "aCrest": "https://crests.football-data.org/79.png"
       },
       {
-        "id": 12,
+        "id": 13,
         "lg": "🇪🇸 西甲",
         "matchDay": "2027-01-03",
         "tm": "01:30",
@@ -280,7 +303,7 @@
         "aCrest": "https://crests.football-data.org/77.png"
       },
       {
-        "id": 13,
+        "id": 14,
         "lg": "🇪🇸 西甲",
         "matchDay": "2027-01-03",
         "tm": "01:30",
@@ -303,7 +326,7 @@
         "aCrest": "https://crests.football-data.org/285.png"
       },
       {
-        "id": 14,
+        "id": 15,
         "lg": "🏴 英超",
         "matchDay": "2027-01-05",
         "tm": "03:30",
@@ -326,7 +349,7 @@
         "aCrest": "https://crests.football-data.org/402.png"
       },
       {
-        "id": 15,
+        "id": 16,
         "lg": "🏴 英超",
         "matchDay": "2027-01-05",
         "tm": "03:30",
@@ -334,7 +357,7 @@
         "a": "AFC Bournemouth",
         "hCn": "Brighton & Hove Albion FC",
         "aCn": "AFC Bournemouth",
-        "hr": 3,
+        "hr": 2,
         "ar": 10,
         "odds": "待获取",
         "matchNum": "",
@@ -349,7 +372,7 @@
         "aCrest": "https://crests.football-data.org/bournemouth.png"
       },
       {
-        "id": 16,
+        "id": 17,
         "lg": "🏴 英超",
         "matchDay": "2027-01-05",
         "tm": "03:30",
@@ -372,7 +395,7 @@
         "aCrest": "https://crests.football-data.org/322.png"
       },
       {
-        "id": 17,
+        "id": 18,
         "lg": "🏴 英超",
         "matchDay": "2027-01-05",
         "tm": "03:30",
@@ -395,7 +418,7 @@
         "aCrest": "https://crests.football-data.org/58.png"
       },
       {
-        "id": 18,
+        "id": 19,
         "lg": "🏴 英超",
         "matchDay": "2027-01-06",
         "tm": "03:30",
@@ -418,7 +441,7 @@
         "aCrest": "https://crests.football-data.org/73.png"
       },
       {
-        "id": 19,
+        "id": 20,
         "lg": "🏴 英超",
         "matchDay": "2027-01-06",
         "tm": "03:30",
@@ -441,7 +464,7 @@
         "aCrest": "https://crests.football-data.org/61.png"
       },
       {
-        "id": 20,
+        "id": 21,
         "lg": "🏴 英超",
         "matchDay": "2027-01-06",
         "tm": "03:30",
@@ -464,7 +487,7 @@
         "aCrest": "https://crests.football-data.org/1076.png"
       },
       {
-        "id": 21,
+        "id": 22,
         "lg": "🇮🇹 意甲",
         "matchDay": "2027-01-02",
         "tm": "03:45",
@@ -472,7 +495,7 @@
         "a": "AC Milan",
         "hCn": "AC Monza",
         "aCn": "AC Milan",
-        "hr": 12,
+        "hr": 13,
         "ar": 3,
         "odds": "待获取",
         "matchNum": "",
@@ -487,7 +510,7 @@
         "aCrest": "https://crests.football-data.org/98.png"
       },
       {
-        "id": 22,
+        "id": 23,
         "lg": "🇮🇹 意甲",
         "matchDay": "2027-01-03",
         "tm": "03:45",
@@ -510,7 +533,7 @@
         "aCrest": "https://crests.football-data.org/109.png"
       },
       {
-        "id": 23,
+        "id": 24,
         "lg": "🇮🇹 意甲",
         "matchDay": "2027-01-05",
         "tm": "03:45",
@@ -533,7 +556,7 @@
         "aCrest": "https://crests.football-data.org/99.png"
       },
       {
-        "id": 24,
+        "id": 25,
         "lg": "🇮🇹 意甲",
         "matchDay": "2027-01-06",
         "tm": "03:45",
@@ -556,7 +579,30 @@
         "aCrest": "https://crests.football-data.org/108.png"
       },
       {
-        "id": 25,
+        "id": 26,
+        "lg": "🇮🇹 意甲",
+        "matchDay": "2027-01-07",
+        "tm": "03:45",
+        "h": "SSC Napoli",
+        "a": "Cagliari Calcio",
+        "hCn": "SSC Napoli",
+        "aCn": "Cagliari Calcio",
+        "hr": 10,
+        "ar": 11,
+        "odds": "待获取",
+        "matchNum": "",
+        "isLottery": false,
+        "handicap": "",
+        "odds_hhad": "",
+        "h2h": "近期无交手记录",
+        "inj": "无关键伤停",
+        "fm": "主(WLLLW): 状态下滑，近5场2胜0平3负 | 客(WLWWW): 状态火爆，近5场4胜0平1负，客场强势",
+        "xp": "football-data.org",
+        "hCrest": "https://crests.football-data.org/113.png",
+        "aCrest": "https://crests.football-data.org/104.png"
+      },
+      {
+        "id": 27,
         "lg": "🇫🇷 法甲",
         "matchDay": "2027-01-03",
         "tm": "03:45",
@@ -579,7 +625,30 @@
         "aCrest": "https://crests.football-data.org/524.png"
       },
       {
-        "id": 26,
+        "id": 28,
+        "lg": "🏴 英超",
+        "matchDay": "2027-01-07",
+        "tm": "04:00",
+        "h": "Manchester United FC",
+        "a": "Newcastle United FC",
+        "hCn": "Manchester United FC",
+        "aCn": "Newcastle United FC",
+        "hr": 15,
+        "ar": 9,
+        "odds": "待获取",
+        "matchNum": "",
+        "isLottery": false,
+        "handicap": "",
+        "odds_hhad": "",
+        "h2h": "近期无交手记录",
+        "inj": "无关键伤停",
+        "fm": "主(LWDWL): 近5场2胜1平2负 | 客(DWDLW): 状态平稳，近5场2胜2平1负",
+        "xp": "football-data.org",
+        "hCrest": "https://crests.football-data.org/66.png",
+        "aCrest": "https://crests.football-data.org/67.png"
+      },
+      {
+        "id": 29,
         "lg": "🇪🇸 西甲",
         "matchDay": "2027-01-02",
         "tm": "04:00",
@@ -602,7 +671,7 @@
         "aCrest": "https://crests.football-data.org/81.png"
       },
       {
-        "id": 27,
+        "id": 30,
         "lg": "🇪🇸 西甲",
         "matchDay": "2027-01-03",
         "tm": "04:00",
@@ -625,7 +694,7 @@
         "aCrest": "https://crests.football-data.org/560.png"
       },
       {
-        "id": 28,
+        "id": 31,
         "lg": "🇪🇸 西甲",
         "matchDay": "2027-01-04",
         "tm": "04:00",
@@ -648,7 +717,7 @@
         "aCrest": "https://crests.football-data.org/263.png"
       },
       {
-        "id": 29,
+        "id": 32,
         "lg": "🇫🇷 法甲",
         "matchDay": "2027-01-02",
         "tm": "04:00",
@@ -671,7 +740,7 @@
         "aCrest": "https://crests.football-data.org/529.png"
       },
       {
-        "id": 30,
+        "id": 33,
         "lg": "🇫🇷 法甲",
         "matchDay": "2027-01-02",
         "tm": "04:00",
@@ -694,7 +763,7 @@
         "aCrest": "https://crests.football-data.org/532.png"
       },
       {
-        "id": 31,
+        "id": 34,
         "lg": "🇫🇷 法甲",
         "matchDay": "2027-01-02",
         "tm": "04:00",
@@ -717,7 +786,7 @@
         "aCrest": "https://crests.football-data.org/522.png"
       },
       {
-        "id": 32,
+        "id": 35,
         "lg": "🇫🇷 法甲",
         "matchDay": "2027-01-02",
         "tm": "04:00",
@@ -740,7 +809,7 @@
         "aCrest": "https://crests.football-data.org/519.png"
       },
       {
-        "id": 33,
+        "id": 36,
         "lg": "🏴 英超",
         "matchDay": "2027-01-05",
         "tm": "04:15",
@@ -763,7 +832,7 @@
         "aCrest": "https://crests.football-data.org/64.png"
       },
       {
-        "id": 34,
+        "id": 37,
         "lg": "🏴 英超",
         "matchDay": "2027-01-06",
         "tm": "04:15",
@@ -772,7 +841,7 @@
         "hCn": "Leeds United FC",
         "aCn": "Manchester City FC",
         "hr": 4,
-        "ar": 2,
+        "ar": 3,
         "odds": "待获取",
         "matchNum": "",
         "isLottery": false,
@@ -786,7 +855,7 @@
         "aCrest": "https://crests.football-data.org/65.png"
       },
       {
-        "id": 35,
+        "id": 38,
         "lg": "🇵🇹 葡超",
         "matchDay": "2027-01-04",
         "tm": "04:15",
@@ -809,7 +878,7 @@
         "aCrest": "https://crests.football-data.org/5575.png"
       },
       {
-        "id": 36,
+        "id": 39,
         "lg": "🇵🇹 葡超",
         "matchDay": "2027-01-02",
         "tm": "04:30",
@@ -832,7 +901,7 @@
         "aCrest": "https://crests.football-data.org/5530.png"
       },
       {
-        "id": 37,
+        "id": 40,
         "lg": "🇵🇹 葡超",
         "matchDay": "2027-01-03",
         "tm": "04:30",
@@ -855,30 +924,7 @@
         "aCrest": "https://crests.football-data.org/496.png"
       },
       {
-        "id": 38,
-        "lg": "🇮🇹 意甲",
-        "matchDay": "2027-01-02",
-        "tm": "19:30",
-        "h": "Cagliari Calcio",
-        "a": "Genoa CFC",
-        "hCn": "Cagliari Calcio",
-        "aCn": "Genoa CFC",
-        "hr": 13,
-        "ar": 14,
-        "odds": "待获取",
-        "matchNum": "",
-        "isLottery": false,
-        "handicap": "",
-        "odds_hhad": "",
-        "h2h": "近期无交手记录",
-        "inj": "无关键伤停",
-        "fm": "主(WLWWW): 状态火爆，近5场4胜0平1负，客场强势 | 客(LLLDL): 状态低迷，近5场0胜1平4负",
-        "xp": "football-data.org",
-        "hCrest": "https://crests.football-data.org/104.png",
-        "aCrest": "https://crests.football-data.org/107.png"
-      },
-      {
-        "id": 39,
+        "id": 41,
         "lg": "🇮🇹 意甲",
         "matchDay": "2027-01-03",
         "tm": "19:30",
@@ -901,7 +947,7 @@
         "aCrest": "https://crests.football-data.org/471.png"
       },
       {
-        "id": 40,
+        "id": 42,
         "lg": "🇮🇹 意甲",
         "matchDay": "2027-01-06",
         "tm": "19:30",
@@ -910,7 +956,7 @@
         "hCn": "Juventus FC",
         "aCn": "Torino FC",
         "hr": 6,
-        "ar": 11,
+        "ar": 12,
         "odds": "待获取",
         "matchNum": "",
         "isLottery": false,
@@ -922,52 +968,6 @@
         "xp": "football-data.org",
         "hCrest": "https://crests.football-data.org/109.png",
         "aCrest": "https://crests.football-data.org/586.png"
-      },
-      {
-        "id": 41,
-        "lg": "🏴 英超",
-        "matchDay": "2027-01-02",
-        "tm": "20:30",
-        "h": "Brighton & Hove Albion FC",
-        "a": "Manchester United FC",
-        "hCn": "Brighton & Hove Albion FC",
-        "aCn": "Manchester United FC",
-        "hr": 3,
-        "ar": 15,
-        "odds": "待获取",
-        "matchNum": "",
-        "isLottery": false,
-        "handicap": "",
-        "odds_hhad": "",
-        "h2h": "近期无交手记录",
-        "inj": "无关键伤停",
-        "fm": "主(WLDWW): 状态良好，近5场3胜1平1负 | 客(LWDWL): 近5场2胜1平2负",
-        "xp": "football-data.org",
-        "hCrest": "https://crests.football-data.org/397.png",
-        "aCrest": "https://crests.football-data.org/66.png"
-      },
-      {
-        "id": 42,
-        "lg": "🇪🇸 西甲",
-        "matchDay": "2027-01-02",
-        "tm": "21:00",
-        "h": "Rayo Vallecano de Madrid",
-        "a": "Club Atlético de Madrid",
-        "hCn": "Rayo Vallecano de Madrid",
-        "aCn": "Club Atlético de Madrid",
-        "hr": 11,
-        "ar": 3,
-        "odds": "待获取",
-        "matchNum": "",
-        "isLottery": false,
-        "handicap": "",
-        "odds_hhad": "",
-        "h2h": "近期无交手记录",
-        "inj": "无关键伤停",
-        "fm": "主(LDLWL): 状态下滑，近5场1胜1平3负，客场疲软 | 客(WDWLL): 近5场2胜1平2负",
-        "xp": "football-data.org",
-        "hCrest": "https://crests.football-data.org/87.png",
-        "aCrest": "https://crests.football-data.org/78.png"
       },
       {
         "id": 43,
@@ -1024,7 +1024,7 @@
         "a": "Venezia FC",
         "hCn": "Torino FC",
         "aCn": "Venezia FC",
-        "hr": 11,
+        "hr": 12,
         "ar": 19,
         "odds": "待获取",
         "matchNum": "",
@@ -1173,7 +1173,7 @@
         "inj": "无关键伤停",
         "fm": "主(DLDDW): 状态平稳，近5场1胜3平1负 | 客(WDWDW): 状态良好，近5场3胜2平0负",
         "xp": "football-data.org",
-        "hCrest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
+        "hCrest": "https://crests.football-data.org/535.png",
         "aCrest": "https://crests.football-data.org/523.png"
       },
       {
